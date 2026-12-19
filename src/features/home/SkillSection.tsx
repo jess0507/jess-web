@@ -5,7 +5,8 @@ export function SkillSection() {
   const { data } = usePortfolio();
 
   return (
-    <div className="flex flex-wrap gap-x-2 gap-y-1">
+    // md 以上改為 contents:各分類直接成為外層(HomePage Skills 區塊)格線的項目
+    <div className="flex flex-wrap gap-x-2 gap-y-1 md:contents">
       {data.skills.map((skill) => (
         <div key={skill.category} className="w-[200px] pb-5">
           <h3 className="font-mono text-base font-bold text-ink">
