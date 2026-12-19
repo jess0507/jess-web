@@ -28,6 +28,8 @@ export interface Project {
   title: string;
   subtitle: string;
   imageUrl: string;
+  /** 圖片在卡片內的呈現方式:cover 填滿裁切(預設)、contain 完整顯示整張圖。 */
+  imageFit: 'cover' | 'contain';
   link: string;
 }
 

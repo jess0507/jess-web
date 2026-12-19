@@ -44,6 +44,7 @@ export function ProjectPage({ layout }: ProjectPageProps) {
             title={project.title}
             subtitle={project.subtitle}
             imageUrl={project.imageUrl}
+            imageFit={project.imageFit}
           />
         </button>
       ))}

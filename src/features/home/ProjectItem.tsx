@@ -4,13 +4,19 @@ interface ProjectItemProps {
   title: string;
   subtitle: string;
   imageUrl: string;
+  imageFit?: 'cover' | 'contain';
 }
 
 /**
  * 專案卡片:hover 時底部浮現半透明標題列(對應 ProjectItem + ProjectCover)。
  * 寬度由外層 grid 決定,高度以固定比例(7:5)推算,讓每張卡片大小一致。
  */
-export function ProjectItem({ title, subtitle, imageUrl }: ProjectItemProps) {
+export function ProjectItem({
+  title,
+  subtitle,
+  imageUrl,
+  imageFit = 'cover',
+}: ProjectItemProps) {
   const [hovering, setHovering] = useState(false);
 
   return (
@@ -19,11 +25,13 @@ export function ProjectItem({ title, subtitle, imageUrl }: ProjectItemProps) {
       onMouseEnter={() => setHovering(true)}
       onMouseLeave={() => setHovering(false)}
     >
-      {/* object-cover + 靠上對齊:各張截圖比例略有差異,統一填滿卡片並保留頂部標題區 */}
+      {/* cover:填滿卡片並靠上對齊,保留頂部標題區;contain:直式截圖等比例完整顯示,兩側留底色 */}
       <img
         src={imageUrl}
         alt={title}
-        className="h-full w-full object-cover object-top"
+        className={`h-full w-full ${
+          imageFit === 'contain' ? 'object-contain' : 'object-cover object-top'
+        }`}
         loading="lazy"
       />
 

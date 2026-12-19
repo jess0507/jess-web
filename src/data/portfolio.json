@@ -96,7 +96,8 @@
       "id": 2,
       "title": "Laki Play",
       "subtitle": "Flutter App",
-      "imageUrl": "/projects/laki-play-app-store.png",
+      "imageUrl": "/projects/larki-play-mobile-screenshot-in-app-store.png",
+      "imageFit": "contain",
       "link": "https://apps.apple.com/ph/app/laki-play-1-ph-sport/id6689505372"
     },
     {
@@ -116,7 +117,7 @@
     {
       "id": 5,
       "title": "W. 采宸美學",
-      "subtitle": "Web",
+      "subtitle": "Flutter Web",
       "imageUrl": "/projects/wcaichen-demo.png",
       "link": "https://liff.line.me/2007351707-g8K73qlP"
     }
