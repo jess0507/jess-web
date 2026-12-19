@@ -90,6 +90,7 @@
       "title": "Lyrics Player",
       "subtitle": "Android App",
       "imageUrl": "/projects/lyrics-player-google-play.png",
+      "store": "Google Play",
       "link": "https://play.google.com/store/apps/details?id=com.js.seek_player"
     },
     {
@@ -98,6 +99,7 @@
       "subtitle": "Flutter App",
       "imageUrl": "/projects/larki-play-mobile-screenshot-in-app-store.png",
       "imageFit": "contain",
+      "store": "App Store",
       "link": "https://apps.apple.com/ph/app/laki-play-1-ph-sport/id6689505372"
     },
     {
@@ -105,6 +107,7 @@
       "title": "IDEKU KIOSK",
       "subtitle": "Android App",
       "imageUrl": "/projects/ideku-kiosk-google-play.png",
+      "store": "Google Play",
       "link": "https://play.google.com/store/apps/details?id=id.ideku.idekiosk&hl=zh_TW"
     },
     {
@@ -112,6 +115,7 @@
       "title": "Moor",
       "subtitle": "Android App",
       "imageUrl": "/projects/moor-google-play.png",
+      "store": "Google Play",
       "link": "https://play.google.com/store/apps/details?id=star.wars.solo&hl=zh_TW"
     },
     {

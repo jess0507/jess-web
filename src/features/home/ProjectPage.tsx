@@ -38,13 +38,15 @@ export function ProjectPage({ layout }: ProjectPageProps) {
           key={project.id}
           type="button"
           onClick={() => handleClick(project.title, project.link)}
-          className="block w-full cursor-pointer"
+          className="group block w-full cursor-pointer"
         >
           <ProjectItem
             title={project.title}
             subtitle={project.subtitle}
             imageUrl={project.imageUrl}
             imageFit={project.imageFit}
+            store={project.store}
+            revealOnCenter={layout?.columns === 1}
           />
         </button>
       ))}

@@ -51,6 +51,7 @@ function parsePortfolio(json: Record<string, unknown>): PortfolioData {
         subtitle: String(o.subtitle ?? ''),
         imageUrl: String(o.imageUrl ?? ''),
         imageFit: o.imageFit === 'contain' ? 'contain' : 'cover',
+        store: String(o.store ?? ''),
         link: String(o.link ?? ''),
       };
     }),

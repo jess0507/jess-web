@@ -30,6 +30,8 @@ export interface Project {
   imageUrl: string;
   /** 圖片在卡片內的呈現方式:cover 填滿裁切(預設)、contain 完整顯示整張圖。 */
   imageFit: 'cover' | 'contain';
+  /** 上架的公開商店(例如 Google Play、App Store);沒有上架則為空字串。 */
+  store: string;
   link: string;
 }
 
