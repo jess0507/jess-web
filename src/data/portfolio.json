@@ -89,35 +89,35 @@
       "id": 1,
       "title": "Lyrics Player",
       "subtitle": "Android App",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/jess-yen.firebasestorage.app/o/lyrics-player-google-play.png?alt=media&token=f312ffbb-0a6c-4726-a0ed-b653f51dcf9f",
+      "imageUrl": "/projects/lyrics-player-google-play.png",
       "link": "https://play.google.com/store/apps/details?id=com.js.seek_player"
     },
     {
       "id": 2,
-      "title": "Daily Fantasy",
+      "title": "Laki Play",
       "subtitle": "Flutter App",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/jess-yen.firebasestorage.app/o/daily-fantasy-app-store-mobile.png?alt=media&token=271cd9c7-e9ad-4a19-b1c8-fa35fe18f71d",
-      "link": "https://apps.apple.com/ph/app/daily-fantasy-1-ph-sport/id6689505372"
+      "imageUrl": "/projects/laki-play-app-store.png",
+      "link": "https://apps.apple.com/ph/app/laki-play-1-ph-sport/id6689505372"
     },
     {
       "id": 3,
       "title": "IDEKU KIOSK",
       "subtitle": "Android App",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/jess-yen.firebasestorage.app/o/ideku-kiosk-google-play.png?alt=media&token=7c580aa8-f380-4b46-a7ea-3daf8ad23258",
+      "imageUrl": "/projects/ideku-kiosk-google-play.png",
       "link": "https://play.google.com/store/apps/details?id=id.ideku.idekiosk&hl=zh_TW"
     },
     {
       "id": 4,
       "title": "Moor",
       "subtitle": "Android App",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/jess-yen.firebasestorage.app/o/moor-google-play.png?alt=media&token=56a69eb3-00b8-4686-b21c-8491b92c55ef",
+      "imageUrl": "/projects/moor-google-play.png",
       "link": "https://play.google.com/store/apps/details?id=star.wars.solo&hl=zh_TW"
     },
     {
       "id": 5,
       "title": "W. 采宸美學",
       "subtitle": "Web",
-      "imageUrl": "https://firebasestorage.googleapis.com/v0/b/jess-yen.firebasestorage.app/o/wcaichen-demo.png?alt=media&token=e9dc529d-93de-4989-b11e-f3871ddd92f3",
+      "imageUrl": "/projects/wcaichen-demo.png",
       "link": "https://liff.line.me/2007351707-g8K73qlP"
     }
   ]

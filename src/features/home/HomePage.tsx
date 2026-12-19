@@ -16,7 +16,7 @@ export function HomePage() {
       {/* Home 區塊 */}
       <section
         id="home"
-        className="w-full px-[10vw] md:px-[15vw]"
+        className="w-full px-[5vw] md:px-[8vw]"
         style={{ scrollMarginTop: 80 }}
       >
         <InfoSection />
@@ -27,7 +27,7 @@ export function HomePage() {
       {/* Projects 區塊 */}
       <section
         id="projects"
-        className="w-full pl-[10vw] pt-4 md:pl-[15vw]"
+        className="w-full pl-[5vw] pt-4 md:pl-[8vw]"
         style={{ scrollMarginTop: 80 }}
       >
         <NimbusInfoSection
@@ -38,7 +38,7 @@ export function HomePage() {
       </section>
 
       <div className="h-10" />
-      <div className="w-full px-[10vw] md:px-[15vw]">
+      <div className="w-full px-[5vw] md:px-[8vw]">
         <ProjectPage />
       </div>
 
@@ -47,7 +47,7 @@ export function HomePage() {
       {/* Skills 區塊 */}
       <section
         id="skills"
-        className="w-full pl-[10vw] md:pl-[15vw]"
+        className="w-full pl-[5vw] md:pl-[8vw]"
         style={{ scrollMarginTop: 80 }}
       >
         <NimbusInfoSection
@@ -58,7 +58,7 @@ export function HomePage() {
       </section>
 
       <div className="h-10" />
-      <div className="w-full px-[10vw] md:px-[15vw]">
+      <div className="w-full px-[5vw] md:px-[8vw]">
         <SkillSection />
       </div>
 
